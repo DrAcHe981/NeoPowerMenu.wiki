@@ -1,2 +1,3 @@
 # Navigation
-[Create your first design](https://github.com/DrAcHe981/NeoPowerMenu/wiki/)
+[Home](https://github.com/DrAcHe981/NeoPowerMenu/wiki/)<br>
+[Setting custom colors](https://github.com/DrAcHe981/NeoPowerMenu/wiki/Setting-custom-colors)
